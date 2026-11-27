@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T16:50:53.853Z",
+  "generated_at": "2026-11-27T17:32:08.469Z",
   "items": {
     "problem:1809": {
       "kind": "problem",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-11-26T16:50:48.906Z",
       "language": "python",
       "lines": 64
+    },
+    "problem:607": {
+      "kind": "problem",
+      "id": "607",
+      "title": "Feature Density and Approximation Quality",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/607",
+      "path": "problems/0607-feature-density-and-approximation-quality",
+      "first_solved_at": "2026-11-27T17:32:06.919Z",
+      "last_pushed_at": "2026-11-27T17:32:06.919Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
