@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 5 problems · 0 labs · 0 math
+**6** solved · 6 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Pass@k and Majority Voting Evaluation Metrics](https://www.deep-ml.com/problems/226) | easy | 2026-11-29 | [solution](problems/0226-pass-k-and-majority-voting-evaluation-metrics) |
+| [Bellman Expectation Equation for State-Value Function](https://www.deep-ml.com/problems/464) | medium | 2026-12-01 | [solution](problems/0464-bellman-expectation-equation-for-state-value-function) |
 | [Feature Density and Approximation Quality](https://www.deep-ml.com/problems/607) | medium | 2026-11-27 | [solution](problems/0607-feature-density-and-approximation-quality) |
 | [The PPO-ptx Objective: Per-Token KL Penalty, Reward on the Last Token, and the Pretraining Term](https://www.deep-ml.com/problems/2655) | medium | 2026-11-30 | [solution](problems/2655-the-ppo-ptx-objective-per-token-kl-penalty-reward-on-the-last-token-and-the-pretraining-term) |
 | [Laplace-Approximate Bayesian Logistic Regression: Monte Carlo and Probit Predictives](https://www.deep-ml.com/problems/1809) | hard | 2026-11-26 | [solution](problems/1809-laplace-approximate-bayesian-logistic-regression-monte-carlo-and-probit-predictives) |
